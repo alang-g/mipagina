@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nombre de la Página</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css"> 
+<body>
+
+  <!-- 🔷 Barra de navegación común -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="../index.html">Alan</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="/index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="/html/estudios.html">Estudios</a></li>
+          <li class="nav-item"><a class="nav-link" href="/html/experiencia.html">Experiencia</a></li>
+          <li class="nav-item"><a class="nav-link" href="/html/hobbies.html">Hobbies</a></li>
+          <li class="nav-item"><a class="nav-link" href="/html/contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+<section class="container py-5">
+  <h2 class="text-center mb-4">Mis Hobbies</h2>
+
+  <div id="hobbiesCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+
+      <!-- 🎮 Slide 1 -->
+      <div class="carousel-item active">
+        <div class="row justify-content-center">
+          <div class="col-md-5 text-center">
+            <img src="/imagenes/gta.jpg" class="img-fluid mb-3" style="max-height: 300px;" alt="Videojuegos">
+            <h5>Videojuegos</h5>
+            <p>Me apasiona explorar mundos virtuales, entender mecánicas de juego y analizar su diseño técnico.</p>
+          </div>
+          <div class="col-md-5 text-center">
+            <img src="/imagenes/fut.jpg" class="img-fluid mb-3" style="max-height: 250px;" alt="Fútbol">
+            <h5>Jugar Fútbol</h5>
+            <p>Disfruto el trabajo en equipo, la estrategia y la energía que se vive en cada partido.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 📚 Slide 2 -->
+      <div class="carousel-item">
+        <div class="row justify-content-center">
+          <div class="col-md-5 text-center">
+            <img src="/imagenes/leer.jpg" class="img-fluid mb-3" style="max-height: 300px;" alt="Tecnología">
+            <h5>Leer sobre tecnología</h5>
+            <p>Me encanta aprender sobre nuevas herramientas, lenguajes y tendencias del desarrollo web.</p>
+          </div>
+          <div class="col-md-5 text-center">
+            <img src="/imagenes/ejer.jpg" class="img-fluid mb-3" style="max-height: 300px;" alt="Ejercicio">
+            <h5>Hacer ejercicio</h5>
+            <p>Mantenerme activo me ayuda a concentrarme mejor y a tener energía para mis proyectos.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 🔧 Slide 3 -->
+      <div class="carousel-item">
+        <div class="row justify-content-center">
+          <div class="col-md-5 text-center">
+            <img src="/imagenes/arduino.jpg" class="img-fluid mb-3" style="max-height: 300px;" alt="Arduino">
+            <h5>Proyectos con Arduino</h5>
+            <p>Me fascina crear sistemas interactivos con sensores, microcontroladores y lógica digital.</p>
+          </div>
+          <div class="col-md-5 text-center">
+            <img src="/imagenes/LCD.jpg" class="img-fluid mb-3" style="max-height: 300px;" alt="Series">
+            <h5>Ver series y películas</h5>
+            <p>Me gusta analizar narrativas, estilos visuales y cómo se construyen los personajes.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- 🔄 Controles personalizados -->
+    <button class="carousel-control-prev carousel-control-dark" type="button" data-bs-target="#hobbiesCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next carousel-control-dark" type="button" data-bs-target="#hobbiesCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+    </button>
+
+    </div>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    </body>
+</html>
